@@ -192,5 +192,11 @@ $_POST berfungsi untuk memanggil data yang telah diinputkan agar bisa ditampilka
 <img width="557" alt="save2" src="https://user-images.githubusercontent.com/62318676/84343343-1d395580-abd2-11ea-9d15-8f43d7076c1b.PNG">
 
 **OUTPUT NO 1**
-Sebelum di Submit
-Sesudah di Submit
+
+Sebelum di Submit:
+
+<img width="345" alt="2AKHIR" src="https://user-images.githubusercontent.com/62318676/84343460-743f2a80-abd2-11ea-9fda-5bf2fcf71614.PNG">
+
+Sesudah di Submit : 
+
+<img width="342" alt="2AKHRRR" src="https://user-images.githubusercontent.com/62318676/84343464-75705780-abd2-11ea-9d3b-77599c9b20df.PNG">
