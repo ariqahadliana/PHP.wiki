@@ -85,4 +85,14 @@ $_POST berfungsi untuk memanggil data yang telah diinputkan agar bisa ditampilka
 * Kemudian jika kedua file tersebut selesai kita simpan dengan ekstensi file HTML dan PHP. Pertama menuju ke htdocs (C:\xampp\htdocs) lokasinya akan berbeda tergantung tempat instalisasi XAMPP. Setelah itu buat folder dengan nama from.php dan output1br dan simpan file tersebut difolder tersebut.
 
 <img width="615" alt="file" src="https://user-images.githubusercontent.com/62318676/84342394-a307d180-abcf-11ea-9eec-522ac7bee5e6.PNG">
+
+OUTPUT NO 1
+Sebelum di 
+
+<img width="328" alt="ot1" src="https://user-images.githubusercontent.com/62318676/84342552-098cef80-abd0-11ea-877a-39de48d2d431.PNG">
+
+Sesudad di
+
+<img width="345" alt="ot1sesuda" src="https://user-images.githubusercontent.com/62318676/84342553-0abe1c80-abd0-11ea-883f-93a31ece1e0b.PNG">
+
 **Latihan 2**
