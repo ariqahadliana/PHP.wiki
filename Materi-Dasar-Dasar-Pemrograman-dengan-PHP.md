@@ -23,14 +23,18 @@ Tugas : Silahkan dipelajari, untuk praktikumnya kerjakan Latihan 1 dan 2 di Modu
  </body>
  </html> 
 
-
+* Tampilan koding data awal
 <img width="432" alt="FROM" src="https://user-images.githubusercontent.com/62318676/84340135-2de5cd80-abca-11ea-91f3-2a33bf2e33f8.PNG">
 
-
 <form action="output1br.php" method="post"> 
+
+* Output 
+<img width="336" alt="output from" src="https://user-images.githubusercontent.com/62318676/84341229-cbda9780-abcc-11ea-8a9a-22ab04c8565e.PNG">
 
 Penjelasan : 
 
 from action => merujuk pada file tabel output 
 
 method => merujuk pada penamaan alias pada file output
+
+2. Kemudian kita akan membuat penanganan input di PHP, PHP dapat menangani variabel input melalui dua macam environment variabel yaitu $_GET dan $_POST. $_POST berfungsi untuk memanggil data yang telah diinputkan agar bisa ditampilkan di file action. Pemanggilan Method GET Menggunakan $_GET. Fungsinya sama dengan $_POST, yaitu membuat data agar bisa ditampilkan dalam file action (file tujuan). Kali ini kita akan menggunakan variabel $_POST, kode PHP-nya sebagai berikut : 
