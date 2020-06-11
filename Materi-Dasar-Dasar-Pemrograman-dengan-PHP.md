@@ -3,7 +3,7 @@ Tugas : Silahkan dipelajari, untuk praktikumnya kerjakan Latihan 1 dan 2 di Modu
 ***
 **Latihan 1**
 
-* Pada Latihan 1 hal pertama yang kita buat adalah membuat form input HTML yang mana kode HTML seperti berikut inI : 
+* Pada Latihan 1 hal pertama yang kita buat adalah membuat form input HTML yang mana kode HTML seperti berikut ini : 
 
  <html>
  <body>
@@ -96,3 +96,40 @@ $_POST berfungsi untuk memanggil data yang telah diinputkan agar bisa ditampilka
 <img width="345" alt="ot1sesuda" src="https://user-images.githubusercontent.com/62318676/84342553-0abe1c80-abd0-11ea-883f-93a31ece1e0b.PNG">
 
 **Latihan 2**
+
+* Pada Latihan 1 hal pertama yang kita buat adalah membuat form input HTML yang mana kode HTML seperti berikut ini : 
+
+<html>
+ <body> 
+<form action="output2.php" method="POST"> 
+ 	NIM : <INPUT TYPE=TEXT NAME="nim"> <BR> <BR> 
+ 	Nama : <INPUT TYPE=TEXT NAME="nama"> <BR> <BR> 
+ 	Jenis Kelamin : <BR> 
+ 	<INPUT TYPE=RADIO NAME="kelamin" VALUE="L"> Laki-laki <BR>
+ 	<INPUT TYPE=RADIO NAME="kelamin" VALUE="P"> Perempuan <BR> 
+	Alamat : <BR> 
+	<TEXTAREA NAME="ALAMAT" ROWS=2 COLS=50> </TEXTAREA> <BR>
+	Program Studi : 
+	<SELECT NAME="prodi" > 
+		<OPTION VALUE="FIS">FISIKA 
+			<OPTION VALUE="BIO">BIOLOGI 
+				<OPTION VALUE="MAT">MATEMATIKA 
+					<OPTION VALUE="SI">SISTEM INFORMASI 
+					</SELECT> 
+					<BR> Bahasa Pemrograman yang dikuasai : <BR>
+					 <INPUT TYPE=CHECKBOX NAME="cek[]" VALUE="PASCAL/DELPHI"> PASCAL/DELPHI <BR> 
+					 <INPUT TYPE=CHECKBOX NAME="cek[]" VALUE="C/C++"> C/C++" <BR> 
+					 <INPUT TYPE=CHECKBOX NAME="cek[]" VALUE="Visual Basic"> Visual Basic <BR> 
+ 
+</FORM>  
+</body>  
+</html
+
+Tampilan koding :
+
+
+<img width="711" alt="2" src="https://user-images.githubusercontent.com/62318676/84342828-bff0d480-abd0-11ea-99a2-09774fa9eb4b.PNG">
+
+Tampilan output : 
+
+<img width="359" alt="2mhs" src="https://user-images.githubusercontent.com/62318676/84342915-f890ae00-abd0-11ea-8955-5d742bd001f4.PNG">
