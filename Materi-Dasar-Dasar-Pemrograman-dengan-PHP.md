@@ -198,7 +198,7 @@ $_POST berfungsi untuk memanggil data yang telah diinputkan agar bisa ditampilka
 
 ***
 
-**OUTPUT NO 2
+**OUTPUT NO 2**
 
 Sebelum di Submit:
 
