@@ -37,4 +37,39 @@ from action => merujuk pada file tabel output
 
 method => merujuk pada penamaan alias pada file output
 
-2. Kemudian kita akan membuat penanganan input di PHP, PHP dapat menangani variabel input melalui dua macam environment variabel yaitu $_GET dan $_POST. $_POST berfungsi untuk memanggil data yang telah diinputkan agar bisa ditampilkan di file action. Pemanggilan Method GET Menggunakan $_GET. Fungsinya sama dengan $_POST, yaitu membuat data agar bisa ditampilkan dalam file action (file tujuan). Kali ini kita akan menggunakan variabel $_POST, kode PHP-nya sebagai berikut : 
+2. Kemudian kita akan membuat penanganan input di PHP, PHP dapat menangani variabel input melalui dua macam environment variabel yaitu $_GET dan $_POST. Kali ini kita akan menggunakan variabel $_POST, kode PHP-nya sebagai berikut : 
+
+<html>
+<body>
+
+	<table border="1" cellpadding="1">
+  	<tr>
+    <td>NIM</td>
+    <td><?php echo $_POST["nim"]; ?></td>
+    </tr>
+    <tr>
+    <td>Nama</td>
+    <td><?php echo $_POST["nama"]; ?></td>
+    </tr>
+    <tr>
+    <td>Jenis Kelamin</td>
+    <td><?php echo $_POST["kelamin"]; ?></td>
+    </tr>
+    <tr>
+    <td>Program Studi</td>
+    <td><?php echo $_POST["prodi"]; ?></td>
+</table>
+</center>
+</body></html>
+
+*Tampilan Coding 
+<img width="366" alt="codingoutput1" src="https://user-images.githubusercontent.com/62318676/84341618-c29dfa80-abcd-11ea-87de-d6c3fcc5dc5e.PNG">
+
+
+*Output
+<img width="508" alt="ouputcoding1" src="https://user-images.githubusercontent.com/62318676/84341639-ce89bc80-abcd-11ea-933f-49c9be0e4e4c.PNG">
+
+
+
+**Penjelasan echo $_POST["nim"] :**
+$_POST berfungsi untuk memanggil data yang telah diinputkan agar bisa ditampilkan di file action.  Pemanggilan Method GET Menggunakan $_GET. Fungsinya sama dengan $_POST, yaitu membuat data agar bisa ditampilkan dalam file action (file tujuan).
