@@ -62,6 +62,7 @@ method => merujuk pada penamaan alias pada file output
 </center>
 </body></html>
 
+
 *Tampilan Coding 
 <img width="366" alt="codingoutput1" src="https://user-images.githubusercontent.com/62318676/84341618-c29dfa80-abcd-11ea-87de-d6c3fcc5dc5e.PNG">
 
