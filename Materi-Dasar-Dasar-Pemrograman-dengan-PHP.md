@@ -139,3 +139,45 @@ Tampilan output :
 from action => merujuk pada file tabel output 
 
 method => merujuk pada penamaan alias pada file output
+
+* Kemudian kita akan membuat penanganan input di PHP, PHP dapat menangani variabel input melalui dua macam environment variabel yaitu $_GET dan $_POST. Kali ini kita akan menggunakan variabel $_POST, kode PHP-nya sebagai berikut : 
+
+<html>
+<body>
+
+	    <table border="1" cellpadding="1">
+  	<tr>
+     <td>NIM</td>
+    <td><?php echo $_POST["nim"]; ?></td>
+    </tr>
+    <tr>
+    <td>Nama</td>
+    <td><?php echo $_POST["nama"]; ?></td>
+    </tr>
+    <tr>
+    <td>Jenis Kelamin</td>
+    <td><?php echo $_POST["kelamin"]; ?></td>
+    </tr>
+    <tr>
+    <td>Bahasa Pemograman yang di sukai</td>
+    <td><?php if (isset( $_POST['cek'])) {
+        $cek=$_POST['cek'];
+        echo "";
+        for ($i=0; $i < count($cek) ; $i++){
+            echo $cek[$i]."<br>";
+        }
+    }
+?></td>
+</tr>
+</table>
+</center>
+</body>
+</html>
+
+Tampilan koding :
+
+<img width="359" alt="2mhs" src="https://user-images.githubusercontent.com/62318676/84343172-a603c180-abd1-11ea-8c62-7fa970e14702.PNG">
+
+Tampilan output :
+
+<img width="380" alt="2ou" src="https://user-images.githubusercontent.com/62318676/84343174-a734ee80-abd1-11ea-8ed8-f1564ec4a1b1.PNG">
