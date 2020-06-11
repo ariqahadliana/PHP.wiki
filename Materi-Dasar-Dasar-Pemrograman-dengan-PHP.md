@@ -86,6 +86,8 @@ $_POST berfungsi untuk memanggil data yang telah diinputkan agar bisa ditampilka
 
 <img width="615" alt="file" src="https://user-images.githubusercontent.com/62318676/84342394-a307d180-abcf-11ea-9eec-522ac7bee5e6.PNG">
 
+***
+
 **OUTPUT NO 1**
 * Sebelum di Submit
 
@@ -94,6 +96,8 @@ $_POST berfungsi untuk memanggil data yang telah diinputkan agar bisa ditampilka
 * Sesudah di Submit
 
 <img width="345" alt="ot1sesuda" src="https://user-images.githubusercontent.com/62318676/84342553-0abe1c80-abd0-11ea-883f-93a31ece1e0b.PNG">
+
+***
 
 **Latihan 2**
 
@@ -191,7 +195,10 @@ $_POST berfungsi untuk memanggil data yang telah diinputkan agar bisa ditampilka
 
 <img width="557" alt="save2" src="https://user-images.githubusercontent.com/62318676/84343343-1d395580-abd2-11ea-9d15-8f43d7076c1b.PNG">
 
-**OUTPUT NO 1**
+
+***
+
+**OUTPUT NO 2
 
 Sebelum di Submit:
 
