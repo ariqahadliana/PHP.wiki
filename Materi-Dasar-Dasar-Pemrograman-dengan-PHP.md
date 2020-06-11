@@ -24,11 +24,13 @@ Tugas : Silahkan dipelajari, untuk praktikumnya kerjakan Latihan 1 dan 2 di Modu
  </html> 
 
 
-
 <img width="432" alt="FROM" src="https://user-images.githubusercontent.com/62318676/84340135-2de5cd80-abca-11ea-91f3-2a33bf2e33f8.PNG">
 
 
 <form action="output1br.php" method="post"> 
+
 Penjelasan : 
+
 from action => merujuk pada file tabel output 
+
 method => merujuk pada penamaan alias pada file output
