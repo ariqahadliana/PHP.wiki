@@ -4,25 +4,24 @@ Tugas : Silahkan dipelajari, untuk praktikumnya kerjakan Latihan 1 dan 2 di Modu
 
 1. Pada Latihan 1 hal pertama yang kita buat adalah membuat form input HTML yang mana kode HTML seperti berikut inI : 
 
-<html>
-<body>
-<form action="output1br.php" method="post">
-NIM: <input type="text" name="nim"><br>
-Nama: <input type="text" name="nama"><br>
-Jenis Kelamin : <BR>
-<input type=RADIO name="kelamin" value="L"> Laki-laki 
-<input type=RADIO name="kelamin" value="P"> Perempuan <BR>
-Program Studi :
-<SELECT NAME="prodi" >
-<OPTION VALUE="Sisitem informasi">SISTEM INFORMASI
-<OPTION VALUE="Fisika">FISIKA
-<OPTION VALUE="Biologi">BIOLOGI
-<OPTION VALUE="Matematikla">MATEMATIKA
-<input type="submit">
-</form>
-</body>
-</html> 
-
+ <html>
+ <body>
+ <form action="output1br.php" method="post">
+ NIM: <input type="text" name="nim"><br>
+ Nama: <input type="text" name="nama"><br>
+ Jenis Kelamin : <BR>
+ <input type=RADIO name="kelamin" value="L"> Laki-laki 
+ <input type=RADIO name="kelamin" value="P"> Perempuan <BR>
+ Program Studi :
+ <SELECT NAME="prodi" >
+ <OPTION VALUE="Sisitem informasi">SISTEM INFORMASI
+ <OPTION VALUE="Fisika">FISIKA
+ <OPTION VALUE="Biologi">BIOLOGI
+ <OPTION VALUE="Matematikla">MATEMATIKA
+ <input type="submit">
+ </form>
+ </body>
+ </html> 
 
 <img width="432" alt="FROM" src="https://user-images.githubusercontent.com/62318676/84340135-2de5cd80-abca-11ea-91f3-2a33bf2e33f8.PNG">
 
