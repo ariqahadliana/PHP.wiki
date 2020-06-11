@@ -176,8 +176,21 @@ method => merujuk pada penamaan alias pada file output
 
 Tampilan koding :
 
-<img width="359" alt="2mhs" src="https://user-images.githubusercontent.com/62318676/84343172-a603c180-abd1-11ea-8c62-7fa970e14702.PNG">
+<img width="380" alt="2ou" src="https://user-images.githubusercontent.com/62318676/84343174-a734ee80-abd1-11ea-8ed8-f1564ec4a1b1.PNG">
 
 Tampilan output :
 
-<img width="380" alt="2ou" src="https://user-images.githubusercontent.com/62318676/84343174-a734ee80-abd1-11ea-8ed8-f1564ec4a1b1.PNG">
+<img width="359" alt="2mhs" src="https://user-images.githubusercontent.com/62318676/84343172-a603c180-abd1-11ea-8c62-7fa970e14702.PNG">
+
+
+**Penjelasan echo $_POST["nim"]; :**
+$_POST berfungsi untuk memanggil data yang telah diinputkan agar bisa ditampilkan di file action.  Pemanggilan Method GET Menggunakan $_GET. Fungsinya sama dengan $_POST, yaitu membuat data agar bisa ditampilkan dalam file action (file tujuan).
+
+
+* Kemudian jika kedua file tersebut selesai kita simpan dengan ekstensi file HTML dan PHP. Pertama menuju ke htdocs (C:\xampp\htdocs) lokasinya akan berbeda tergantung tempat instalisasi XAMPP. Setelah itu buat folder dengan nama mhs.php dan output2 dan simpan file tersebut difolder tersebut.
+
+<img width="557" alt="save2" src="https://user-images.githubusercontent.com/62318676/84343343-1d395580-abd2-11ea-9d15-8f43d7076c1b.PNG">
+
+**OUTPUT NO 1**
+Sebelum di Submit
+Sesudah di Submit
