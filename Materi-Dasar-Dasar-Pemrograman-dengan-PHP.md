@@ -31,7 +31,7 @@ Tugas : Silahkan dipelajari, untuk praktikumnya kerjakan Latihan 1 dan 2 di Modu
 * Output 
 <img width="336" alt="output from" src="https://user-images.githubusercontent.com/62318676/84341229-cbda9780-abcc-11ea-8a9a-22ab04c8565e.PNG">
 
-Penjelasan : 
+**Penjelasan : **
 
 from action => merujuk pada file tabel output 
 
@@ -64,10 +64,12 @@ method => merujuk pada penamaan alias pada file output
 
 
 *Tampilan Coding 
+
 <img width="366" alt="codingoutput1" src="https://user-images.githubusercontent.com/62318676/84341618-c29dfa80-abcd-11ea-87de-d6c3fcc5dc5e.PNG">
 
 
 *Output
+
 <img width="508" alt="ouputcoding1" src="https://user-images.githubusercontent.com/62318676/84341639-ce89bc80-abcd-11ea-933f-49c9be0e4e4c.PNG">
 
 
