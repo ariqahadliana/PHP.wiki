@@ -162,6 +162,9 @@ method => merujuk pada penamaan alias pada file output
     <td>Jenis Kelamin</td>
     <td><?php echo $_POST["kelamin"]; ?></td>
     </tr>
+    <td>Alamat</td>
+    <td><?php echo $_POST["ALAMAT"]; ?></td>
+    </tr>
     <tr>
     <td>Bahasa Pemograman yang di sukai</td>
     <td><?php if (isset( $_POST['cek'])) {
@@ -206,4 +209,4 @@ Sebelum di Submit:
 
 Sesudah di Submit : 
 
-<img width="342" alt="2AKHRRR" src="https://user-images.githubusercontent.com/62318676/84343464-75705780-abd2-11ea-9d3b-77599c9b20df.PNG">
+<img width="332" alt="2AKHRRRBR" src="https://user-images.githubusercontent.com/62318676/84344274-8752fa00-abd4-11ea-9383-9fd013dcb13d.PNG">
