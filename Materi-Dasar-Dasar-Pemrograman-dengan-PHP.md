@@ -25,13 +25,13 @@ Tugas : Silahkan dipelajari, untuk praktikumnya kerjakan Latihan 1 dan 2 di Modu
  </html> 
 
 
-* Tampilan koding data awal
+Tampilan koding data awal
 
 <img width="432" alt="FROM" src="https://user-images.githubusercontent.com/62318676/84340135-2de5cd80-abca-11ea-91f3-2a33bf2e33f8.PNG">
 
 <form action="output1br.php" method="post"> 
 
-* Output 
+Output 
 
 <img width="336" alt="output from" src="https://user-images.githubusercontent.com/62318676/84341229-cbda9780-abcc-11ea-8a9a-22ab04c8565e.PNG">
 
@@ -67,12 +67,12 @@ method => merujuk pada penamaan alias pada file output
 </body></html>
 
 
-*Tampilan Coding 
+Tampilan Coding 
 
 <img width="366" alt="codingoutput1" src="https://user-images.githubusercontent.com/62318676/84341618-c29dfa80-abcd-11ea-87de-d6c3fcc5dc5e.PNG">
 
 
-*Output
+Output
 
 <img width="508" alt="ouputcoding1" src="https://user-images.githubusercontent.com/62318676/84341639-ce89bc80-abcd-11ea-933f-49c9be0e4e4c.PNG">
 
@@ -87,11 +87,11 @@ $_POST berfungsi untuk memanggil data yang telah diinputkan agar bisa ditampilka
 <img width="615" alt="file" src="https://user-images.githubusercontent.com/62318676/84342394-a307d180-abcf-11ea-9eec-522ac7bee5e6.PNG">
 
 **OUTPUT NO 1**
-* Sebelum di 
+* Sebelum di Submit
 
 <img width="328" alt="ot1" src="https://user-images.githubusercontent.com/62318676/84342552-098cef80-abd0-11ea-877a-39de48d2d431.PNG">
 
-* Sesudah di
+* Sesudah di Submit
 
 <img width="345" alt="ot1sesuda" src="https://user-images.githubusercontent.com/62318676/84342553-0abe1c80-abd0-11ea-883f-93a31ece1e0b.PNG">
 
@@ -133,3 +133,9 @@ Tampilan koding :
 Tampilan output : 
 
 <img width="359" alt="2mhs" src="https://user-images.githubusercontent.com/62318676/84342915-f890ae00-abd0-11ea-8955-5d742bd001f4.PNG">
+
+**Penjelasan :** 
+
+from action => merujuk pada file tabel output 
+
+method => merujuk pada penamaan alias pada file output
