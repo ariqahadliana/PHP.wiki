@@ -81,4 +81,8 @@ method => merujuk pada penamaan alias pada file output
 **Penjelasan echo $_POST["nim"] :**
 $_POST berfungsi untuk memanggil data yang telah diinputkan agar bisa ditampilkan di file action.  Pemanggilan Method GET Menggunakan $_GET. Fungsinya sama dengan $_POST, yaitu membuat data agar bisa ditampilkan dalam file action (file tujuan).
 
-Latihan 2
+
+* Kemudian jika kedua file tersebut selesai kita simpan dengan ekstensi file HTML dan PHP. Pertama menuju ke htdocs (C:\xampp\htdocs) lokasinya akan berbeda tergantung tempat instalisasi XAMPP. Setelah itu buat folder dengan nama from.php dan output1br dan simpan file tersebut difolder tersebut.
+
+<img width="615" alt="file" src="https://user-images.githubusercontent.com/62318676/84342394-a307d180-abcf-11ea-9eec-522ac7bee5e6.PNG">
+**Latihan 2**
